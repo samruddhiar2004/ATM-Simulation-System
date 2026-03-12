@@ -43,5 +43,13 @@ Example Table:
 
 Account_No | Name | PIN | Balance
 
+## Screenshots
+
+### ATM Login Screen
+![ATM Login](screenshots/login.png)
+
+### ATM Dashboard
+![ATM Dashboard](screenshots/dashboard.png)
+
 ## Author
 Samruddhi Ranmode
